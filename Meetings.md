@@ -6,3 +6,12 @@
 To Dos: 
 - Herausfinden wie die Kommunikation zwischen Handy und Uhr funktioniert.
 
+### #2 Meeting 19.11: Erste Projektbesprechung mit Stakeholder
+* abstecken des genauen Projektumfanges
+*  Feautures: einfacher Emotionentracker, Abfrage über Uhr, Übersichtgraph auf Handy, Graph der Stimmung über Tag/Woche/Monat, mögliche Erweiterung: einfaches Tagebuch, Herzrate, GPS
+
+### #3 Meeting 23.11: Gruppenbesprechung 
+* Risikoeinschätzung
+* Festlegung der verwendeten Watch
+* Möglichkeiten: Handyapp + Smartwatch App, Handyapp --> Notifications an Watch 
+ 
