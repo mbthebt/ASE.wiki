@@ -1,4 +1,2 @@
-Welcome to the ASE wiki!
+Welcome to the Wiki for our Emotion Tracker!
 
-* Projektmanagmenttool : Taiga.io
-* GanttChart: Agantty 
