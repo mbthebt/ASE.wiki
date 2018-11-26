@@ -6,12 +6,25 @@
 To Dos: 
 - Herausfinden wie die Kommunikation zwischen Handy und Uhr funktioniert.
 
-### #2 Meeting 19.11: Erste Projektbesprechung mit Stakeholder
-* abstecken des genauen Projektumfanges
-*  Feautures: einfacher Emotionentracker, Abfrage über Uhr, Übersichtgraph auf Handy, Graph der Stimmung über Tag/Woche/Monat, mögliche Erweiterung: einfaches Tagebuch, Herzrate, GPS
+### #2 Meeting 19.11: Projektbesprechung mit Stakeholder
+* Abstecken des genauen Projektumfanges
+* Festlegung der Features:
+* * einfacher Emotion Tracker
+* * Abfrage über Uhr
+* * Übersichtsgraph auf Handy
+* * Graph der Stimmung über Tag/Woche/Monat
+* mögliche Erweiterung:
+* * einfaches Tagebuch
+* * Herzfrequenz
+* * GPS
 
 ### #3 Meeting 23.11: Gruppenbesprechung 
 * Risikoeinschätzung
-* Festlegung der verwendeten Watch
-* Möglichkeiten: Handyapp + Smartwatch App, Handyapp --> Notifications an Watch 
+* Festlegung der verwendeten Smartwatch
+* Möglichkeiten: Handyapp + Smartwatch App, Handyapp --> Notifications an Smartwatch
  
+### #4 Meeting 26.11: Besprechung der Pecha Kucha Präsentation
+* Erstellung der Folien mit Timer
+* Generierung eines Handlungsstrangs
+* Auswahl der Bilder
+* Einstudieren der Präsentation mit Text
