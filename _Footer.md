@@ -1,1 +1,1 @@
-footer
+_By Marlene Bauer, Florian Habler, Hannes Heuberger, Florian Pilsl._
