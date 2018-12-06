@@ -11,3 +11,6 @@ Emotion, Colors and Design:
 
 Studies:
 * https://www.paulekman.com/blog/scientists-study-emotion-agree/
+* https://www.mindfacts.de/emotion-tracking
+* https://www.tech.de/news/dieses-app-kann-emotionen-erkennen-10092996.html
+* https://dl.gi.de/bitstream/handle/20.500.12116/6029/Roidl_Ruesing_2014.pdf?sequence=2&isAllowed=y
