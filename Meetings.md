@@ -40,8 +40,9 @@ Die Implementierung unseres Projekts erfolgt im Kontext des Affective Computing.
 Unser Emotion Tracker, der den Gemütszustand mittels Smartwatch abfrägt, ist leicht und intuitiv zu bedienen bei gleichzeitigem Spaß an der Nutzung. Mit der gekoppelten Applikation auf dem Smartphone können passende Visualisierungen angesehen und Einstellungen vorgenommen werden.
 
 ### Nutzergruppen
-* Personen, die viele Termine haben, stark ausgelastet sind, viele Aufgaben jeden Tag erledigen müssen
-* Personen, die psychisch oft überfordert sind, ihre Emotionen nicht kontrollieren können, sich wenig motivieren können
+* Personen, die sich wenig motivieren können
+* Personen, die ihre emotionale Entwicklung über Tag/Woche/Jahr beobachten wollen 
+* Personen, die ihre Aktivitäten und die damit verbundene Emotion analysieren wollen 
 
 ### Systemkomponenten und technisches Konzept
 Es werden zwei Apps erstellt. Eine für Android SmartWatches mit WearOS und eine App für Android Smartphones. Die Apps werden in Kotiln geschrieben. Für das Visualisieren der Emotionsdaten wird MPAndroidChart benutzt. Die Kommunikation zwischen Phone und Watch läuft über die DataLayerAPI.
